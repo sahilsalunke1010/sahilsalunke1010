@@ -1,5 +1,5 @@
 
-# 👋 Hey, I'm Sahil! Nice to Meet You!
+# 👋 Hey, I'm Sahil!
 
 ### 🛡️ Aspiring Cyber Security Professional | B.Sc. Computer Science Graduate
 
@@ -35,6 +35,7 @@
 A cybersecurity project focused on detecting, monitoring, and analyzing suspicious activities using honeypot technology and security tools.
 
 **Technologies & Tools:**
+
 - Cowrie & Dionaea – Honeypots
 - Suricata – Network Intrusion Detection
 - MISP – Threat Intelligence
@@ -67,6 +68,8 @@ A cybersecurity project focused on detecting, monitoring, and analyzing suspicio
 
 ## 🎓 Certifications & Learning
 
+**Areas of Learning:**
+
 - Cyber Security Fundamentals
 - Network Security
 - Ethical Hacking
@@ -80,22 +83,6 @@ A cybersecurity project focused on detecting, monitoring, and analyzing suspicio
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sahilsalunke1010&show_icons=true&theme=tokyonight" height="165" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sahilsalunke1010&theme=tokyonight" height="165" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sahilsalunke1010&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahilsalunke1010&theme=tokyo-night" width="100%" />
 </p>
 
 ---
