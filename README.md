@@ -56,13 +56,6 @@ A cybersecurity project focused on detecting, monitoring, and analyzing suspicio
 
 **Security Platforms:** Kali Linux, Wireshark, Suricata, MISP, Cowrie, Dionaea, Elasticsearch, Kibana.
 
----
-
-## 💻 Technologies I Use
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,java,javascript,aws,jupyter,cpp,c,arduino,raspberrypi,docker,git,python" />
-</p>
 
 ---
 
