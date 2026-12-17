@@ -1,81 +1,116 @@
-# Hey, I'm Sahil! Nice to Meet You! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-###
-<b>Call Me 👇</b>
-###
-###
+# 👋 Hey, I'm Sahil! Nice to Meet You!
 
-<div align="center">
-  <img src="spy.gif" alt="Demo Video" />
-</div>
+### 🛡️ Aspiring Cyber Security Professional | B.Sc. Computer Science Graduate
 
-<a href="https://github.com/404"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+---
 
+## 👨‍💻 About Me
 
-###
+- 🔐 Passionate about Cyber Security, Ethical Hacking, and Network Security.
+- 🌐 Interested in Cloud Computing, Linux, and Web Technologies.
+- 🚀 Exploring security tools, threat intelligence, and emerging technologies.
+- 💻 Enjoy building practical cybersecurity projects and experimenting with new technologies.
+- 🎯 Continuously learning and improving my technical skills.
 
-<h2 align="center">About Me</h2>
+---
 
-###
+## 🛡️ Cyber Security Focus
 
-🌐 I'm passionate about building systems with Cyber Security, cloud, and web technologies.\
-🚀 I'm always exploring emerging tools and platforms to stay ahead in the tech world.\
-🤝 I enjoy collaborating on innovative projects, especially those involving smart devices, automation, or connected systems.\
-🎯 In my free time, I dive into tech blogs, creative coding, and experimenting with new ideas to fuel my inspiration.
-###
-<a href="https://github.com/404"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+- Network Security & Monitoring
+- Ethical Hacking
+- Threat Intelligence
+- Digital Forensics
+- SIEM & Security Operations
+- Honeypot Technology
+- Vulnerability Assessment
+- Linux System Administration
 
+---
 
-<h2 align="center">My Stats</h2>
+## 🚀 Featured Project
 
-###
+### 🔥 DeceptiGrid – Integrated Honeypot & Threat Intelligence Platform
 
-<div align="center">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sahilsalunke1010&theme=bear" width="750" alt="stats graph"/>
+A cybersecurity project focused on detecting, monitoring, and analyzing suspicious activities using honeypot technology and security tools.
 
+**Technologies & Tools:**
+- Cowrie & Dionaea – Honeypots
+- Suricata – Network Intrusion Detection
+- MISP – Threat Intelligence
+- Elasticsearch & Kibana – Security Monitoring
+- Python – Dashboard & Automation
+- Docker – Containerization
+- Linux – System Administration
 
-</div>
-<a href="https://github.com/404"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+🔗 **[View DeceptiGrid Repository](https://github.com/sahilsalunke1010/DeceptiGrid)**
 
-###
+---
 
-<h2 align="center">Techs I Use</h2>
+## 🧰 Cyber Security Tools
 
-###
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,docker,python,git,bash" />
+</p>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" width="52" alt="linux logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" width="52" alt="java logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" width="52" alt="javascript logo" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white&style=for-the-badge" height="40" alt="aws logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" height="40" width="52" alt="jupyter logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-plain.svg" height="40" width="52" alt="cplusplus logo"  />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" height="40" alt="C logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg" height="40" width="52" alt="embeddedc logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original-wordmark.svg" height="40" width="52" alt="arduino logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="40" width="52" alt="raspberrypi logo"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain-wordmark.svg" height="40" width="52" alt="docker logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" height="40" width="52" alt="git logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" width="52" alt="python logo"  />
-</div>
+**Security Platforms:** Kali Linux, Wireshark, Suricata, MISP, Cowrie, Dionaea, Elasticsearch, Kibana.
 
-<a href="https://github.com/404"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+---
 
-###
+## 💻 Technologies I Use
 
-<h2 align="center">Find Me</h2>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,java,javascript,aws,jupyter,cpp,c,arduino,raspberrypi,docker,git,python" />
+</p>
 
-###
+---
 
-<div align="center">
-  <a href="#" target="_blank" rel="noopener noreferrer"> <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="discord logo"  /></a>
-  <br>
- <a href="#" target="_blank" rel="noopener noreferrer">
- <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0A66C2&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo" />
- </a>
+## 🎓 Certifications & Learning
 
-</div>
-<a href="https://github.com/404"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+- Cyber Security Fundamentals
+- Network Security
+- Ethical Hacking
+- Linux Administration
+- Cloud Security
 
-###
+---
 
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sahilsalunke1010&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sahilsalunke1010&theme=tokyonight" height="165" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sahilsalunke1010&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sahilsalunke1010&theme=tokyo-night" width="100%" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://github.com/sahilsalunke1010">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
+
+⭐ *"Learning, Building, Securing — One Step at a Time."*
